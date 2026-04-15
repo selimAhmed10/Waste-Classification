@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waste Classifier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Waste Classifier</h1>
+        <p>Glass | Metal | Paper | Plastic-Polyethene</p>
+        <div class="options">
+            <button id="camera-btn"> Take Photo</button>
+            <button id="upload-btn"> Upload Image</button>
+            <input type="file" id="file-input" accept="image/*" style="display:none">
+        </div>
+        <div class="preview-area">
+            <video id="video" autoplay playsinline style="display:none"></video>
+            <canvas id="canvas" style="display:none"></canvas>
+            <img id="uploaded-img" style="display:none; max-width:100%; border-radius:20px;">
+            <div id="placeholder">Preview will appear here</div>
+        </div>
+        <div class="result" id="result">
+            <p>Prediction will appear here</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
